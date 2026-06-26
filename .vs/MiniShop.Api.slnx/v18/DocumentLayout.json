@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MiniShop.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD693CBC-15D4-F999-50C8-CCE389C86A9F}|MiniShop.Api\\MiniShop.Api.csproj|c:\\minishop.api\\minishop.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{FD693CBC-15D4-F999-50C8-CCE389C86A9F}|MiniShop.Api\\MiniShop.Api.csproj|solutionrelative:minishop.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD693CBC-15D4-F999-50C8-CCE389C86A9F}|MiniShop.Api\\MiniShop.Api.csproj|c:\\minishop.api\\minishop.api\\minishop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FD693CBC-15D4-F999-50C8-CCE389C86A9F}|MiniShop.Api\\MiniShop.Api.csproj|solutionrelative:minishop.api\\minishop.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\MiniShop.Api\\MiniShop.Api\\.gitignore",
+              "RelativeDocumentMoniker": "MiniShop.Api\\.gitignore",
+              "ToolTip": "C:\\MiniShop.Api\\MiniShop.Api\\.gitignore",
+              "RelativeToolTip": "MiniShop.Api\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-26T17:07:08.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiniShop.Api.http",
+              "DocumentMoniker": "C:\\MiniShop.Api\\MiniShop.Api\\MiniShop.Api.http",
+              "RelativeDocumentMoniker": "MiniShop.Api\\MiniShop.Api.http",
+              "ToolTip": "C:\\MiniShop.Api\\MiniShop.Api\\MiniShop.Api.http",
+              "RelativeToolTip": "MiniShop.Api\\MiniShop.Api.http",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAgwJYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-26T16:14:20.005Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

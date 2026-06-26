@@ -1,0 +1,161 @@
+@MiniShopApi_HostAddress = http://localhost:5031
+
+### Health check (template)
+GET {{MiniShopApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+### Categories - Get all
+GET {{MiniShopApi_HostAddress}}/api/categories
+Accept: application/json
+
+###
+### Categories - Get by id
+GET {{MiniShopApi_HostAddress}}/api/categories/1
+Accept: application/json
+
+###
+### Categories - Create
+POST {{MiniShopApi_HostAddress}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "Trang điểm",
+  "description": "Son môi, phấn má, kem nền, mascara"
+}
+
+###
+### Categories - Update
+PUT {{MiniShopApi_HostAddress}}/api/categories/1
+Content-Type: application/json
+
+{
+  "name": "Trang điểm cao cấp",
+  "description": "Son môi, phấn má, kem nền, mascara",
+  "isActive": true
+}
+
+###
+### Categories - Delete
+DELETE {{MiniShopApi_HostAddress}}/api/categories/1
+Accept: application/json
+
+###
+### Customers - Get all
+GET {{MiniShopApi_HostAddress}}/api/customers
+Accept: application/json
+
+###
+### Customers - Get by id
+GET {{MiniShopApi_HostAddress}}/api/customers/1
+Accept: application/json
+
+###
+### Customers - Create
+POST {{MiniShopApi_HostAddress}}/api/customers
+Content-Type: application/json
+
+{
+  "fullName": "Nguyen Van A",
+  "phoneNumber": "0901234567",
+  "email": "nguyenvana@example.com",
+  "address": "123 Nguyen Trai, Q1, TP.HCM"
+}
+
+###
+### Customers - Update
+PUT {{MiniShopApi_HostAddress}}/api/customers/1
+Content-Type: application/json
+
+{
+  "fullName": "Nguyen Van A Updated",
+  "phoneNumber": "0907654321",
+  "email": "updated.nguyenvana@example.com",
+  "address": "456 Le Loi, Q1, TP.HCM"
+}
+
+###
+### Customers - Delete
+DELETE {{MiniShopApi_HostAddress}}/api/customers/1
+Accept: application/json
+
+###
+### Products - Get all
+GET {{MiniShopApi_HostAddress}}/api/products
+Accept: application/json
+
+###
+### Products - Get by id
+GET {{MiniShopApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+### Products - Create
+POST {{MiniShopApi_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Son lì Velvet",
+  "description": "Chất son mịn, bền màu",
+  "price": 199000,
+  "stockQuantity": 50,
+  "categoryId": 1
+}
+
+###
+### Products - Update
+PUT {{MiniShopApi_HostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Son lì Velvet Premium",
+  "description": "Chất son mịn hơn, bền màu cả ngày",
+  "price": 249000,
+  "stockQuantity": 40,
+  "isActive": true,
+  "categoryId": 1
+}
+
+###
+### Products - Delete
+DELETE {{MiniShopApi_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+### Orders - Get all
+GET {{MiniShopApi_HostAddress}}/api/orders
+Accept: application/json
+
+###
+### Orders - Get by id
+GET {{MiniShopApi_HostAddress}}/api/orders/1
+Accept: application/json
+
+###
+### Orders - Create
+POST {{MiniShopApi_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2
+    }
+  ]
+}
+
+###
+### Orders - Update status
+PUT {{MiniShopApi_HostAddress}}/api/orders/1/status
+Content-Type: application/json
+
+{
+  "status": "Confirmed"
+}
+
+###
+### Orders - Delete
+DELETE {{MiniShopApi_HostAddress}}/api/orders/1
+Accept: application/json
